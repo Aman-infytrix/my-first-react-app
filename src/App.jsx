@@ -19,6 +19,7 @@ function Card({ImageSrc, ImageAlt, title, taste, qty, price}){
         <p>Quantity : {qty} Kg</p>
         <p>price : {price}/Kg</p>
         <button onClick={loveBtnHandler}>{liked ? '❤️' : '🤍'}</button>
+        <button>Counter</button>
       </div>
     </div>
   </>)
