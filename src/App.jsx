@@ -6,6 +6,10 @@ import './App.css'
 
 function Card({ImageSrc, ImageAlt, title, taste, qty, price}){
   const [liked, setLiked] = useState(false);
+  const [counter, setCounter] = useState(0);
+  const counterHandler = ()=>{
+    setCounter((prevCounter)=> prevCounter + 1);
+  };
   const loveBtnHandler = ()=>{
   setLiked(!liked);
   }
@@ -19,7 +23,7 @@ function Card({ImageSrc, ImageAlt, title, taste, qty, price}){
         <p>Quantity : {qty} Kg</p>
         <p>price : {price}/Kg</p>
         <button onClick={loveBtnHandler}>{liked ? '❤️' : '🤍'}</button>
-        <button>Counter</button>
+        <button onClick={counterHandler}>{counter}</button>
       </div>
     </div>
   </>)
