@@ -1,0 +1,44 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 30rem;
+  width: 20rem;
+  border: 2px grey solid;
+  border-radius: 8px;
+  background-color: coral;
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.cardContainer:hover {
+  transform: scale(1.03);
+}
+
+.cardContainer img {
+  margin-top: 15px;
+  height: 10rem;
+  width: 80%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cardDetails {
+  color: black;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
